@@ -4,7 +4,7 @@
 
 This project focuses on analyzing customer churn in the banking sector to understand why customers leave the bank and identify the key factors influencing customer churn.
 
-The project uses Python for data cleaning and preprocessing, SQL for data analysis, and Power BI for creating an interactive dashboard to visualize important KPIs and customer churn patterns.
+The project uses Python for data cleaning and preprocessing, SQL for data analysis, Power BI , Tableau for creating an interactive dashboard to visualize important KPIs and customer churn patterns.
 
 ## 2. Project Objective
 
@@ -16,8 +16,10 @@ The main objective of this project is to analyze customer behavior and identify 
 - Compare active and inactive customers.
 - Identify key factors influencing customer retention.
 - Create an interactive Power BI dashboard to present meaningful insights.
+- Tableau for Data visualization and interactive dashboard creation.
 - Support data-driven decisions to improve customer retention.
 
+  
 ## 3. Dataset Description
 
 - Total Records: 10,000 customers
@@ -44,7 +46,8 @@ The main objective of this project is to analyze customer behavior and identify 
 - **NumPy:** Numerical operations.
 - **SQL (MySQL):** Data analysis and identifying customer churn patterns.
 - **Power BI:** Interactive dashboard creation and data visualization.
-
+- **Tableau:** Data visualization and interactive dashboard creation.
+- 
 ## 5. Project Workflow
 
 ### Step 1: Data Cleaning and Preprocessing (Python)
@@ -77,6 +80,14 @@ The main objective of this project is to analyze customer behavior and identify 
 - Analyzed customer behavior based on age, gender, and account activity.
 - Used charts and visualizations to present key findings.
 
+### Step 4: Data Visualization (Tableau)
+
+- Imported the cleaned dataset into Tableau.
+- Created interactive visualizations.
+- Analyzed customer churn across different geographical locations.
+- Compared customer churn based on age and account activity.
+- Presented key findings through Tableau dashboards.
+
 ## 6. Key Findings
 
 - The overall customer churn rate was **20.38%**.
@@ -89,7 +100,7 @@ The main objective of this project is to analyze customer behavior and identify 
 
 This project helped me understand customer churn patterns and identify the factors influencing customer retention.
 
-By combining Python, SQL, and Power BI, I gained practical experience in data cleaning, data analysis, and dashboard development.
+By combining Python, SQL, and Power BI,Tableau I gained practical experience in data cleaning, data analysis, and dashboard development.
 
 The insights from this analysis can help banks understand customer behavior, identify high-risk customer segments, and make data-driven decisions to improve customer retention.
 
